@@ -255,6 +255,16 @@ const SPRITE_CONFIG = {
       { src: 'images/sprites/beatriz/sheet_E.png', match: ['stance', 'idle_1'], poses: ['face_front', 'block', 'hit', 'ko', 'victory_1', 'stance'] }],
     portraits: FACES,
   },
+  arsany: {
+    sheets: [
+      { src: 'images/sprites/arsany/sheet_A.png', poses: ['idle_1', 'idle_2', 'idle_3', 'idle_4', 'walk_fwd_1', 'walk_fwd_2', 'walk_fwd_3', 'walk_fwd_4', 'walk_fwd_5', 'walk_fwd_6'] },
+      { src: 'images/sprites/arsany/sheet_B.png', match: ['walk_back_1', 'walk_fwd_1'], poses: ['walk_back_1', 'walk_back_2', 'walk_back_3', 'walk_back_4', 'walk_back_5', 'walk_back_6', 'crouch', 'jump_1', 'jump_2', 'jump_3'] },
+      { src: 'images/sprites/arsany/sheet_C.png', match: ['punch_1', 'idle_1'], poses: ['punch_1', 'punch_2', 'strong_1', 'strong_2', 'kick_1', 'kick_2', 'crouch_punch', 'sweep_1', 'sweep_2', 'jump_kick', 'jump_punch', 'crouch_block'] },
+      { src: 'images/sprites/arsany/sheet_D.png', match: ['special_3', 'idle_1'], poses: ['crouch_hit', 'knockdown_1', 'knockdown_2', 'getup_1', 'getup_2', 'victory_2', 'special_1', 'special_2', 'special_3'] },
+      { src: 'images/sprites/arsany/sheet_E.png', match: ['stance', 'idle_1'], poses: ['face_front', 'block', 'hit', 'skip', 'victory_1', 'stance'] }],
+    portraits: FACES,
+    alias: { ko: 'knockdown_2' }, // his sheet E K.O. is cut off by the image edge
+  },
   // Shared objects (docs/object-prompts.md): what the fighters throw (sheet O1) and the floor items (sheet O2), plus
   // drawings already in a sheet F. objects: true = no portraits, no size fit, no mirror-match colours. Each figure
   // is re-sampled at its in-game size, size: { pose: ['w' | 'h', units] }, with hd: 2 = twice the detail (one
