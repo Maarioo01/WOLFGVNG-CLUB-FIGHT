@@ -16,15 +16,15 @@ Base sheets A–E are the same for everyone. Sheet D's `special_1..3` use the SP
 |---|---|---|---|
 | Jaime | `jaime` | something with the VPN | a Docker container falls from the sky |
 | Borja | `borja` | volleyball spike | his office chair rolls in from behind and hooks the rival |
-| Mario | `mario` | bars rise from the floor and hit | — (missing) |
+| Mario | `mario` | bars rise from the floor and hit | pulls out a laptop and fires cryptocoins at the rival |
 | Beatriz | `beatriz` | throws a flip phone | Mario Bros piranha plant |
 | Arsany | `arsany` | throws hot coffee in the face | the Sphinx rises from the ground and runs the rival over |
 | Mido (Mohamed) | `mido` | throws churros / porras | grows giant and stomps |
-| Arturo | `arturo` | R2-D2 shoots a laser (R2-D2 is always with him) | — (missing) |
+| Arturo | `arturo` | R2-D2 shoots a laser (R2-D2 is always with him) | summons a robot dog that attacks |
 | Alejandro | `al` | the Claude Code mascot appears and attacks | Freddy from FNAF appears and attacks |
 | Max | `max` | tennis ball smash | plugs two cables into the rival and electrocutes him |
 | Nando | `nando` | a stork drops a dirty nappy | runs the rival over with his BMW X7 |
-| Esther | `esther` | throws an invoice | drinks a matcha and … (unfinished) |
+| Esther | `esther` | throws an invoice | drinks a matcha and summons a laser beam that disintegrates the rival |
 | Abdulla | `abdulla` | a drone appears and shoots | Mario or Borja hold the rival while Abdulla hits him |
 | Dani | `dani` | pulls a random tool out of his jacket and throws it | a giant "microduck" pecks the rival |
 | Adri | `adri` | throws a radio-controlled car that explodes | throws a huge cake |
